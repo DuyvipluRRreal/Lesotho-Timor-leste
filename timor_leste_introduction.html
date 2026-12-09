@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Khám phá Timor-Leste – đất nước trẻ ở Đông Nam Á với biển đảo hoang sơ, văn hóa Tais và cà phê nổi tiếng.">
+<title>Timor-Leste — The Hidden Paradise</title>
+<style>
+:root{
+  --ink:#17212b;--muted:#64717d;--paper:#fffaf2;--red:#c92732;--gold:#f2bd42;
+  --teal:#087e83;--deep:#103d46;--line:rgba(23,33,43,.12);--white:#fff;
+  --shadow:0 18px 55px rgba(18,44,48,.12)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,250,242,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1160px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:.04em}
+.flag{width:34px;height:22px;position:relative;background:#c92732;border:1px solid #ddd;overflow:hidden;display:inline-block}
+.flag:before{content:"";position:absolute;inset:0 auto 0 0;width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent;border-left:19px solid #f2bd42}
+.flag:after{content:"";position:absolute;left:0;top:0;width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent;border-left:14px solid #111}
+.flag i{position:absolute;left:7px;top:7px;color:white;font-size:8px;z-index:2}
+.links{display:flex;gap:20px;align-items:center;font-size:.9rem;color:#45525d}
+.links a:hover{color:var(--red)}
+.menu{display:none;border:0;background:transparent;font-size:1.5rem}
+.hero{min-height:650px;position:relative;display:flex;align-items:center;overflow:hidden;color:white;background:linear-gradient(105deg,rgba(7,35,43,.88),rgba(7,35,43,.28)),linear-gradient(0deg,#103d46 0%,transparent 55%),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:auto -8% -170px 35%;height:300px;border-radius:50%;background:rgba(242,189,66,.16);filter:blur(50px)}
+.hero-inner{max-width:1160px;width:100%;margin:auto;padding:90px 24px 120px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:800;color:#ffd66e}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+h1{font-size:clamp(3.2rem,8vw,6.8rem);line-height:.96;letter-spacing:-.065em;margin:22px 0;max-width:850px}
+h1 span{color:#ffd66e}
+.hero p{font-size:1.18rem;max-width:600px;color:rgba(255,255,255,.86)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;font-weight:800;transition:.2s;border:1px solid transparent}
+.btn.primary{background:var(--gold);color:#25221b}.btn.ghost{border-color:rgba(255,255,255,.5);color:white}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.hero-note{position:absolute;right:6%;bottom:55px;z-index:2;border:1px solid rgba(255,255,255,.35);background:rgba(8,38,46,.45);backdrop-filter:blur(10px);padding:15px 19px;border-radius:16px;font-size:.85rem}
+.hero-note strong{display:block;color:#ffd66e;font-size:1.2rem}
+.wrap{max-width:1160px;margin:auto;padding:90px 24px}
+.section-head{max-width:700px;margin-bottom:38px}
+.kicker{color:var(--teal);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:900}
+h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.045em;margin:10px 0 14px}
+.lead{font-size:1.08rem;color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-42px;position:relative;z-index:4}
+.stat{background:white;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:18px;padding:22px}
+.stat b{display:block;font-size:1.75rem;letter-spacing:-.04em;color:var(--deep)}
+.stat span{font-size:.85rem;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.flag-card{background:#fff;border-radius:26px;padding:28px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.big-flag{width:100%;aspect-ratio:1.65;background:#d92332;position:relative;overflow:hidden;border-radius:8px;box-shadow:0 10px 25px #0002}
+.big-flag:before{content:"";position:absolute;left:0;top:0;width:0;height:0;border-top:130px solid transparent;border-bottom:130px solid transparent;border-left:220px solid #f5c342}
+.big-flag:after{content:"";position:absolute;left:0;top:0;width:0;height:0;border-top:100px solid transparent;border-bottom:100px solid transparent;border-left:170px solid #111}
+.star{position:absolute;left:82px;top:calc(50% - 14px);color:white;font-size:30px;z-index:2}
+.flag-caption{font-size:.85rem;color:var(--muted);margin:14px 0 0}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.fact{background:#f4efe5;padding:15px;border-radius:14px}
+.fact small{display:block;color:var(--muted);font-weight:700}
+.fact strong{font-size:1rem}
+.places{background:#f1eee6}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.place{min-height:310px;border-radius:22px;overflow:hidden;position:relative;color:white;background:#1c4148;isolation:isolate}
+.place:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,25,31,.9),rgba(5,25,31,.04) 75%),var(--bg) center/cover;z-index:-1;transition:transform .5s}
+.place:hover:before{transform:scale(1.05)}
+.place-content{position:absolute;left:24px;right:24px;bottom:22px}
+.place .number{font-size:.75rem;color:#ffd66e;letter-spacing:.15em;font-weight:900}
+.place h3{font-size:1.65rem;margin:5px 0}
+.place p{margin:0;color:rgba(255,255,255,.82);max-width:470px}
+.p1{--bg:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=80')}
+.p2{--bg:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80')}
+.p3{--bg:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80')}
+.p4{--bg:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=80')}
+.culture-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info-card{padding:28px;border-radius:22px;background:white;border:1px solid var(--line)}
+.icon{font-size:2rem}
+.info-card h3{font-size:1.35rem;margin:12px 0 7px}
+.info-card p{color:var(--muted);margin:0}
+.food{background:var(--deep);color:white}
+.food .lead{color:rgba(255,255,255,.7)}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.food-card{padding:24px;border-radius:20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13)}
+.food-card .emoji{font-size:2.6rem}
+.food-card h3{margin:12px 0 5px}
+.food-card p{margin:0;color:rgba(255,255,255,.7);font-size:.94rem}
+.itinerary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.day{border-top:3px solid var(--gold);background:white;padding:20px;border-radius:0 0 16px 16px;box-shadow:0 10px 28px rgba(0,0,0,.05)}
+.day small{color:var(--teal);font-weight:900;letter-spacing:.12em}
+.day h3{margin:8px 0}
+.day p{color:var(--muted);font-size:.92rem;margin:0}
+.cta{background:linear-gradient(120deg,#c92732,#8f1e2a);color:white;border-radius:28px;padding:52px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.cta h2{max-width:650px;margin:8px 0}
+.cta p{color:rgba(255,255,255,.8);margin:0}
+.footer{background:#102d34;color:rgba(255,255,255,.7);padding:35px 24px}
+.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.88rem}
+.top{position:fixed;right:20px;bottom:20px;border:0;background:var(--gold);color:#1b252a;width:46px;height:46px;border-radius:50%;font-size:1.2rem;box-shadow:var(--shadow);cursor:pointer;display:none}
+.top.show{display:block}
+@media(max-width:760px){
+ .links{display:none;position:absolute;top:60px;left:0;right:0;background:var(--paper);padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.menu{display:block}
+ .hero{min-height:620px}.hero-note{right:24px;bottom:20px}
+ .stats{grid-template-columns:repeat(2,1fr);margin:18px 24px 0}
+ .wrap{padding:65px 22px}.about-grid,.cards,.culture-grid{grid-template-columns:1fr}
+ .food-grid{grid-template-columns:1fr}.itinerary{grid-template-columns:1fr 1fr}
+ .cta{padding:32px;display:block}.cta .btn{margin-top:22px}
+}
+@media(max-width:420px){.itinerary{grid-template-columns:1fr}.stat{padding:16px}.stat b{font-size:1.45rem}.hero-inner{padding-top:70px}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#home"><span class="flag"><i>★</i></span> TIMOR-LESTE</a>
+    <button class="menu" id="menuBtn" aria-label="Mở menu">☰</button>
+    <div class="links" id="navLinks">
+      <a href="#about">Giới thiệu</a><a href="#places">Điểm đến</a><a href="#culture">Văn hóa</a><a href="#food">Ẩm thực</a><a href="#tour">Lịch trình</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">Khám phá Đông Nam Á</div>
+    <h1>THE HIDDEN<br><span>PARADISE.</span></h1>
+    <p>Timor-Leste — nơi biển xanh gặp gỡ những ngọn núi hùng vĩ, nơi văn hóa truyền thống vẫn được gìn giữ qua từng sợi vải Tais.</p>
+    <div class="actions">
+      <a class="btn primary" href="#places">Khám phá ngay <span aria-hidden="true"> ↗</span></a>
+      <a class="btn ghost" href="#tour">Xem hành trình</a>
+    </div>
+  </div>
+  <div class="hero-note"><strong>11th ASEAN member</strong>Gia nhập ASEAN ngày 26/10/2025</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>14,919 km²</b><span>Diện tích xấp xỉ</span></div>
+  <div class="stat"><b>~1.4 triệu</b><span>Dân số ước tính</span></div>
+  <div class="stat"><b>Dili</b><span>Thủ đô</span></div>
+  <div class="stat"><b>USD</b><span>Đồng tiền sử dụng</span></div>
+</div>
+
+<section class="wrap" id="about">
+  <div class="about-grid">
+    <div>
+      <div class="section-head">
+        <div class="kicker">01 / Tổng quan đất nước</div>
+        <h2>Một đất nước nhỏ bé, một bản sắc lớn lao.</h2>
+        <p class="lead">Timor-Leste, còn được gọi là Đông Timor, nằm ở phía đông đảo Timor thuộc khu vực Đông Nam Á. Quốc gia này nổi bật với lịch sử đấu tranh giành độc lập, thiên nhiên đa dạng và những cộng đồng văn hóa giàu bản sắc.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><small>Tên chính thức</small><strong>Democratic Republic of Timor-Leste</strong></div>
+        <div class="fact"><small>Thủ đô</small><strong>Dili</strong></div>
+        <div class="fact"><small>Ngôn ngữ chính thức</small><strong>Tetum & Portuguese</strong></div>
+        <div class="fact"><small>Độc lập được khôi phục</small><strong>20/05/2002</strong></div>
+        <div class="fact"><small>Tôn giáo phổ biến</small><strong>Công giáo La Mã</strong></div>
+        <div class="fact"><small>Thành viên ASEAN</small><strong>Thứ 11 · 2025</strong></div>
+      </div>
+    </div>
+    <div class="flag-card">
+      <div class="big-flag"><span class="star">★</span></div>
+      <h3 style="margin:18px 0 5px">Quốc kỳ Timor-Leste</h3>
+      <p class="flag-caption">Màu đỏ tượng trưng cho cuộc đấu tranh giành độc lập; vàng gợi nhắc dấu tích của chủ nghĩa thực dân; đen tượng trưng cho những khó khăn cần vượt qua; trắng tượng trưng cho hòa bình.</p>
+    </div>
+  </div>
+</section>
+
+<section class="places" id="places">
+ <div class="wrap">
+  <div class="section-head">
+    <div class="kicker">02 / Những nơi đáng khám phá</div>
+    <h2>Thiên nhiên vẫn còn nguyên nét hoang sơ.</h2>
+    <p class="lead">Từ bờ biển yên bình đến những đỉnh núi cao, Timor-Leste đem đến nhiều trải nghiệm cho người yêu thiên nhiên và khám phá.</p>
+  </div>
+  <div class="cards">
+    <article class="place p1"><div class="place-content"><div class="number">01 — DILI</div><h3>Cristo Rei</h3><p>Tượng Chúa Kitô nổi bật trên mũi đất hướng ra biển, là một biểu tượng quen thuộc của thủ đô Dili.</p></div></article>
+    <article class="place p2"><div class="place-content"><div class="number">02 — ISLAND ESCAPE</div><h3>Atauro Island</h3><p>Hòn đảo nổi tiếng với làn nước trong, cảnh quan ven biển và cơ hội khám phá thế giới dưới mặt nước.</p></div></article>
+    <article class="place p3"><div class="place-content"><div class="number">03 — EASTERN TIP</div><h3>Jaco Island</h3><p>Điểm đến thiên nhiên ở phía đông, được biết đến với bãi cát sáng màu và làn nước xanh.</p></div></article>
+    <article class="place p4"><div class="place-content"><div class="number">04 — MOUNTAIN ADVENTURE</div><h3>Mount Ramelau</h3><p>Ngọn núi cao nhất Timor-Leste, hấp dẫn những người thích trekking và ngắm bình minh.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="wrap" id="culture">
+ <div class="section-head">
+  <div class="kicker">03 / Văn hóa & truyền thống</div>
+  <h2>Bản sắc được dệt nên qua nhiều thế hệ.</h2>
+  <p class="lead">Văn hóa Timor-Leste là sự kết hợp của nhiều truyền thống địa phương, lịch sử và ảnh hưởng từ bên ngoài.</p>
+ </div>
+ <div class="culture-grid">
+  <div class="info-card"><div class="icon">🧵</div><h3>Tais — Nghệ thuật dệt truyền thống</h3><p>Tais là loại vải dệt thủ công với hoa văn và màu sắc đặc trưng. Vải được sử dụng trong trang phục, nghi lễ và các dịp quan trọng. Nghề dệt Tais được UNESCO ghi danh năm 2021 vào danh sách di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.</p></div>
+  <div class="info-card"><div class="icon">🎉</div><h3>Lễ hội & ngày kỷ niệm</h3><p>Ngày Khôi phục Độc lập 20/5 và Ngày Thanh niên 12/11 là những dịp có ý nghĩa đặc biệt. Các hoạt động cộng đồng góp phần gìn giữ ký ức lịch sử và bản sắc dân tộc.</p></div>
+  <div class="info-card"><div class="icon">🎶</div><h3>Âm nhạc & múa</h3><p>Âm nhạc, điệu múa và các hoạt động nghi lễ truyền thống thể hiện sự gắn kết cộng đồng. Mỗi vùng có thể có phong cách và tập quán riêng.</p></div>
+  <div class="info-card"><div class="icon">☕</div><h3>Cà phê Timor</h3><p>Cà phê là một sản phẩm nông nghiệp quan trọng và cũng là một phần trong hình ảnh của đất nước. Cà phê trồng tại vùng cao được nhiều người biết đến.</p></div>
+ </div>
+</section>
+
+<section class="food" id="food">
+ <div class="wrap">
+  <div class="section-head">
+   <div class="kicker" style="color:#ffd66e">04 / Hương vị địa phương</div>
+   <h2>Thưởng thức Timor-Leste qua ẩm thực.</h2>
+   <p class="lead">Ẩm thực địa phương sử dụng nhiều nguyên liệu quen thuộc như ngô, sắn, rau củ, cá và dừa.</p>
+  </div>
+  <div class="food-grid">
+   <article class="food-card"><div class="emoji">🌽</div><h3>Batar Da'an</h3><p>Món ăn truyền thống thường kết hợp ngô, đậu và bí đỏ — giản dị nhưng giàu hương vị địa phương.</p></article>
+   <article class="food-card"><div class="emoji">🐟</div><h3>Ikan Sabuko</h3><p>Món cá thường được chế biến cùng me và húng quế, tạo nên vị chua thơm đặc trưng.</p></article>
+   <article class="food-card"><div class="emoji">☕</div><h3>Timorese Coffee</h3><p>Cà phê vùng cao là thức uống đáng thử, đồng thời là một trong những sản phẩm nổi bật của Timor-Leste.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="wrap" id="tour">
+ <div class="section-head">
+  <div class="kicker">05 / Gợi ý hành trình</div>
+  <h2>Coast & Culture Escape.</h2>
+  <p class="lead">Một lịch trình tham khảo 4 ngày 3 đêm để cảm nhận cả nhịp sống thủ đô, văn hóa địa phương và vẻ đẹp biển đảo.</p>
+ </div>
+ <div class="itinerary">
+  <article class="day"><small>DAY 01</small><h3>Chào Dili</h3><p>Đến thủ đô, nhận phòng và khám phá khu vực ven biển.</p></article>
+  <article class="day"><small>DAY 02</small><h3>Lịch sử & văn hóa</h3><p>Tham quan Cristo Rei và tìm hiểu các sản phẩm thủ công Tais.</p></article>
+  <article class="day"><small>DAY 03</small><h3>Khám phá Atauro</h3><p>Dành thời gian khám phá cảnh quan đảo và hoạt động ven biển.</p></article>
+  <article class="day"><small>DAY 04</small><h3>Hẹn gặp lại!</h3><p>Thưởng thức cà phê địa phương, mua quà lưu niệm và khởi hành.</p></article>
+ </div>
+ <div style="margin-top:34px" class="cta">
+  <div><div class="eyebrow">Your next adventure</div><h2>Đừng chỉ nghe kể. Hãy tự mình khám phá!</h2><p>Timor-Leste — Come for the views, stay for the culture.</p></div>
+  <a class="btn primary" href="#home">Trở về đầu trang ↑</a>
+ </div>
+</section>
+
+<footer class="footer">
+ <div class="footer-inner"><div><strong style="color:white">TIMOR-LESTE · THE HIDDEN PARADISE</strong><br>Khám phá vẻ đẹp và bản sắc của Đông Timor.</div><div>Trang giới thiệu phục vụ mục đích học tập.<br>Thông tin dân số là số liệu xấp xỉ; lịch trình là gợi ý tham khảo.</div></div>
+</footer>
+<button class="top" id="topBtn" aria-label="Lên đầu trang">↑</button>
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+const topBtn=document.getElementById('topBtn');
+window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>500));
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
