@@ -71,15 +71,11 @@ h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.045em;marg
 .place p{margin:0;color:rgba(255,255,255,.82);max-width:470px}
 .p1{--bg:url('image/dili.jpeg')}
 .p2{--bg:url('image/atauro.jpg')}
-.p3{--bg:url('image/ramalau.jpg')}
-.p4{--bg:url('image/jaco.jpg')}
+.p3{--bg:url('image/jaco.jpg')}
+.p4{--bg:url('image/ramalau.jpg')}
 .culture-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .info-card{padding:22px;border-radius:22px;background:white;border:1px solid var(--line)}
-.info-card img{display:block;width:100%;height:190px;object-fit:cover;border-radius:14px;margin-bottom:14px}
-.image-placeholder{height:190px;border-radius:14px;margin-bottom:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:#fff;background:linear-gradient(135deg,#174b4d,#b47b45);padding:16px}
-.image-placeholder .placeholder-icon{font-size:2.7rem;line-height:1}
-.image-placeholder strong{font-size:1rem}
-.image-placeholder code{font-size:.8rem;color:#fff;background:rgba(0,0,0,.2);padding:5px 9px;border-radius:7px}
+.info-card img{display:block;width:100%;height:190px;object-fit:cover;border-radius:14px;margin-bottom:14px;background:#e9e2d5}
 .food-card img{display:block;width:100%;height:160px;object-fit:cover;border-radius:13px;margin-bottom:14px}
 .icon{font-size:2rem}
 .info-card h3{font-size:1.35rem;margin:12px 0 7px}
@@ -114,6 +110,16 @@ h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.045em;marg
  .cta{padding:32px;display:block}.cta .btn{margin-top:22px}
 }
 @media(max-width:420px){.itinerary{grid-template-columns:1fr}.stat{padding:16px}.stat b{font-size:1.45rem}.hero-inner{padding-top:70px}}
+.password-gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#082b35f5,#103d46f2),url('image/hero.jpeg') center/cover}
+.password-box{width:min(420px,100%);padding:34px;border-radius:24px;background:#fffaf2;text-align:center;box-shadow:0 25px 80px #0005}
+.gate-flag{font-size:2.4rem}
+.gate-kicker{font-size:.72rem;font-weight:900;letter-spacing:.18em;color:#087e83}
+.password-box h2{margin:8px 0}
+.password-box>p{color:#64717d}
+.password-box label{display:block;text-align:left;font-weight:800;margin:18px 0 6px}
+.password-box input{width:100%;padding:13px;border:1px solid #d8d1c5;border-radius:10px;font:inherit}
+.password-box button{width:100%;margin-top:14px;padding:13px;border:0;border-radius:99px;background:#f2bd42;font:inherit;font-weight:900;cursor:pointer}
+.password-box .password-error{min-height:1.4em;color:#c92732;font-size:.88rem;margin-bottom:0}
 </style>
 </head>
 <body>
@@ -121,7 +127,6 @@ h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.045em;marg
 <div class="password-gate" id="passwordGate">
  <form class="password-box" id="passwordForm"><div class="gate-flag">🇹🇱</div><p class="gate-kicker">THE HIDDEN PARADISE</p><h2>Chào mừng bạn!</h2><p>Nhập mật khẩu để truy cập website.</p><label for="sitePassword">Mật khẩu</label><input id="sitePassword" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required><button type="submit">Vào website →</button><p class="password-error" id="passwordError" aria-live="polite"></p></form>
 </div>
-<style>.password-gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#082b35f5,#103d46f2),url('image/hero.jpeg') center/cover}.password-box{width:min(420px,100%);padding:34px;border-radius:24px;background:#fffaf2;text-align:center;box-shadow:0 25px 80px #0005}.gate-flag{font-size:2.4rem}.gate-kicker{font-size:.72rem;font-weight:900;letter-spacing:.18em;color:#087e83}.password-box h2{margin:8px 0}.password-box>p{color:#64717d}.password-box label{display:block;text-align:left;font-weight:800;margin:18px 0 6px}.password-box input{width:100%;padding:13px;border:1px solid #d8d1c5;border-radius:10px;font:inherit}.password-box button{width:100%;margin-top:14px;padding:13px;border:0;border-radius:99px;background:#f2bd42;font:inherit;font-weight:900;cursor:pointer}.password-box .password-error{min-height:1.4em;color:#c92732;font-size:.88rem;margin-bottom:0}</style>
 
 <nav class="nav">
   <div class="nav-inner">
@@ -200,35 +205,12 @@ h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.045em;marg
   <h2>Bản sắc được dệt nên qua nhiều thế hệ.</h2>
   <p class="lead">Văn hóa Timor-Leste là sự kết hợp của nhiều truyền thống địa phương, lịch sử và ảnh hưởng từ bên ngoài.</p>
  </div>
-<div class="culture-grid">
-  <div class="info-card">
-    <img src="image/tais.jpg" alt="Vải dệt Tais">
-    <div class="icon">🧵</div>
-    <h3>Tais — Nghệ thuật dệt truyền thống</h3>
-    <p>Tais là loại vải dệt thủ công với hoa văn và màu sắc đặc trưng. Vải được sử dụng trong trang phục, nghi lễ và các dịp quan trọng. Nghề dệt Tais được UNESCO ghi danh năm 2021 vào danh sách di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.</p>
-  </div>
-
-  <div class="info-card">
-    <img src="image/festival.jpg" alt="Lễ hội và ngày kỷ niệm Timor-Leste">
-    <div class="icon">🎉</div>
-    <h3>Lễ hội & ngày kỷ niệm</h3>
-    <p>Ngày Khôi phục Độc lập 20/5 và Ngày Thanh niên 12/11 là những dịp có ý nghĩa đặc biệt. Các hoạt động cộng đồng góp phần gìn giữ ký ức lịch sử và bản sắc dân tộc.</p>
-  </div>
-
-  <div class="info-card">
-    <img src="image/music-dance.jpg" alt="Âm nhạc và múa truyền thống Timor-Leste">
-    <div class="icon">🎶</div>
-    <h3>Âm nhạc & múa</h3>
-    <p>Âm nhạc, điệu múa và các hoạt động nghi lễ truyền thống thể hiện sự gắn kết cộng đồng. Mỗi vùng có thể có phong cách và tập quán riêng.</p>
-  </div>
-
-  <div class="info-card">
-    <img src="image/coffee.jpeg" alt="Cà phê Timor-Leste">
-    <div class="icon">☕</div>
-    <h3>Cà phê Timor</h3>
-    <p>Cà phê là một sản phẩm nông nghiệp quan trọng và cũng là một phần trong hình ảnh của đất nước. Cà phê trồng tại vùng cao được nhiều người biết đến.</p>
-  </div>
-</div>
+ <div class="culture-grid">
+  <div class="info-card"><img src="image/tais.jpg" alt="Vải dệt Tais"><div class="icon">🧵</div><h3>Tais — Nghệ thuật dệt truyền thống</h3><p>Tais là loại vải dệt thủ công với hoa văn và màu sắc đặc trưng. Vải được sử dụng trong trang phục, nghi lễ và các dịp quan trọng. Nghề dệt Tais được UNESCO ghi danh năm 2021 vào danh sách di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.</p></div>
+  <div class="info-card"><img src="image/festival.jpg" alt="Lễ hội và ngày kỷ niệm tại Timor-Leste" loading="lazy"><div class="icon">🎉</div><h3>Lễ hội & ngày kỷ niệm</h3><p>Ngày Khôi phục Độc lập 20/5 và Ngày Thanh niên 12/11 là những dịp có ý nghĩa đặc biệt. Các hoạt động cộng đồng góp phần gìn giữ ký ức lịch sử và bản sắc dân tộc.</p></div>
+  <div class="info-card"><img src="image/music-dance.jpg" alt="Âm nhạc và múa truyền thống Timor-Leste" loading="lazy"><div class="icon">🎶</div><h3>Âm nhạc & múa</h3><p>Âm nhạc, điệu múa và các hoạt động nghi lễ truyền thống thể hiện sự gắn kết cộng đồng. Mỗi vùng có thể có phong cách và tập quán riêng.</p></div>
+  <div class="info-card"><img src="image/coffee.jpeg" alt="Cà phê Timor-Leste"><div class="icon">☕</div><h3>Cà phê Timor</h3><p>Cà phê là một sản phẩm nông nghiệp quan trọng và cũng là một phần trong hình ảnh của đất nước. Cà phê trồng tại vùng cao được nhiều người biết đến.</p></div>
+ </div>
 </section>
 
 <section class="food" id="food">
@@ -274,17 +256,103 @@ h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.045em;marg
  <div class="footer-inner"><div><strong style="color:white">TIMOR-LESTE · THE HIDDEN PARADISE</strong><br>Khám phá vẻ đẹp và bản sắc của Đông Timor.</div><div>Trang giới thiệu phục vụ mục đích học tập.<br>Thông tin dân số là số liệu xấp xỉ; lịch trình là gợi ý tham khảo.</div></div>
 </footer>
 <button class="top" id="topBtn" aria-label="Lên đầu trang">↑</button>
+
 <script>
-const menuBtn=document.getElementById('menuBtn');
-const navLinks=document.getElementById('navLinks');
-menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
-navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
-const topBtn=document.getElementById('topBtn');
-window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>500));
-topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+(() => {
+  'use strict';
+
+  // Mobile navigation
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  if (menuBtn && navLinks) {
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // Back-to-top button
+  const topBtn = document.getElementById('topBtn');
+  if (topBtn) {
+    window.addEventListener('scroll', () => {
+      topBtn.classList.toggle('show', window.scrollY > 500);
+    }, { passive: true });
+    topBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // Password gate: sessionStorage keeps access while navigating between the two pages.
+  const gate = document.getElementById('passwordGate');
+  const passwordForm = document.getElementById('passwordForm');
+  const passwordInput = document.getElementById('sitePassword');
+  const passwordError = document.getElementById('passwordError');
+  const storageKey = 'timorSiteUnlocked';
+  if (gate && passwordForm && passwordInput) {
+    try {
+      if (sessionStorage.getItem(storageKey) === 'yes') {
+        gate.remove();
+      } else {
+        passwordForm.addEventListener('submit', event => {
+          event.preventDefault();
+          if (passwordInput.value === 'memaychet') {
+            try { sessionStorage.setItem(storageKey, 'yes'); } catch (_) {}
+            gate.remove();
+          } else if (passwordError) {
+            passwordError.textContent = 'Mật khẩu chưa đúng. Vui lòng thử lại.';
+            passwordInput.select();
+          }
+        });
+      }
+    } catch (_) {
+      passwordForm.addEventListener('submit', event => {
+        event.preventDefault();
+        if (passwordInput.value === 'memaychet') gate.remove();
+        else if (passwordError) passwordError.textContent = 'Mật khẩu chưa đúng. Vui lòng thử lại.';
+      });
+    }
+  }
+
+  // Lucky wheel
+  const wheel = document.getElementById('luckyWheel');
+  const spinBtn = document.getElementById('spinBtn');
+  const result = document.getElementById('wheelResult');
+  if (wheel && spinBtn && result) {
+    const prizes = [
+      'Bạn nhận được quà lưu niệm Tais!',
+      'Chúc mừng! Một phần quà nhỏ đang chờ bạn.',
+      'Bạn nhận được trải nghiệm thử cà phê Timor!',
+      'Bạn nhận ưu đãi 5% cho gói tour (mô phỏng).',
+      'May mắn nhé! Hãy thử quay lại lần nữa.',
+      'Cảm ơn bạn đã tham gia!'
+    ];
+    let rotation = 0;
+    let spinning = false;
+    spinBtn.addEventListener('click', () => {
+      if (spinning) return;
+      spinning = true;
+      spinBtn.disabled = true;
+      const prizeIndex = Math.floor(Math.random() * prizes.length);
+      const segment = 360 / prizes.length;
+      const target = 360 * 6 + (360 - (prizeIndex * segment + segment / 2));
+      rotation += target;
+      wheel.style.transform = `rotate(${rotation}deg)`;
+      result.textContent = 'Vòng quay đang chạy...';
+      window.setTimeout(() => {
+        result.textContent = prizes[prizeIndex];
+        spinBtn.disabled = false;
+        spinning = false;
+      }, 4300);
+    });
+  }
+})();
 </script>
 
-<script>(function(){const KEY='timorSiteUnlocked';const gate=document.getElementById('passwordGate');if(sessionStorage.getItem(KEY)==='yes')gate.remove();document.getElementById('passwordForm').addEventListener('submit',function(e){e.preventDefault();const value=document.getElementById('sitePassword').value;if(value==='memaychet'){sessionStorage.setItem(KEY,'yes');gate.remove();}else{document.getElementById('passwordError').textContent='Mật khẩu chưa đúng. Vui lòng thử lại.';document.getElementById('sitePassword').select();}});})();</script>
-<script>(function(){const wheel=document.getElementById('luckyWheel');const btn=document.getElementById('spinBtn');const result=document.getElementById('wheelResult');if(!wheel||!btn)return;const prizes=['Bạn nhận được quà lưu niệm Tais!','Chúc mừng! Một phần quà nhỏ đang chờ bạn.','Bạn nhận được trải nghiệm thử cà phê Timor!','Bạn nhận ưu đãi 5% cho gói tour (mô phỏng).','May mắn nhé! Hãy thử quay lại lần nữa.','Cảm ơn bạn đã tham gia!'];let rotation=0;let spinning=false;btn.addEventListener('click',()=>{if(spinning)return;spinning=true;btn.disabled=true;const index=Math.floor(Math.random()*prizes.length);const segment=360/prizes.length;const target=360*6+(360-(index*segment+segment/2));rotation+=target;wheel.style.transform='rotate('+rotation+'deg)';result.textContent='Vòng quay đang chạy...';setTimeout(()=>{result.textContent=prizes[index];btn.disabled=false;spinning=false;},4300);});})();</script>
 </body>
 </html>
